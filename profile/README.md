@@ -1,16 +1,18 @@
-## imash
+# imash
 
-**Make your website make sense to AI.**
+imash is a Philadelphia-based software consultancy. We work on Drupal sites that need experienced hands, whether that means a new build, a complex feature, an upgrade or migration, or ongoing maintenance.
 
-imash is a software studio that helps small and mid-sized businesses get cited by the answer engines people now ask instead of searching — ChatGPT, Perplexity, Gemini, and Google's AI Overviews — and puts the same technology to work in their delivery workflows and products.
+## What we do
 
-**What we do**
-- **AI search readiness** — make your Drupal, WordPress, or custom site readable and citable by assistants
-- **Workflow automation** — take the repetitive middle out of delivery: content ops, migrations, QA, internal tools
-- **AI integration for startups** — scope, architect, and ship model-backed features
+- Build new Drupal sites and custom features
+- Upgrade and migrate older Drupal platforms
+- Take over sites that have become difficult to maintain
+- Write custom modules, integrations and automated tests
+- Improve security, performance and development workflows
+- Build custom web applications and AI integrations when they are the right fit
 
-**How we work:** senior engineers end to end, fixed-scope and measured before and after, with no account layer or default retainer. Everything we build is documented and owned by your team.
+Most client work is private. Our public Drupal work is on [Drupal.org](https://www.drupal.org/imash), and [Elaman Imashov](https://www.drupal.org/u/elaman) maintains more than 30 contributed projects.
 
-Most of our work lives in client repositories — here we publish open-source tools and Drupal modules.
+## Contact
 
-**Start with a free audit →** [ima.sh/audit](https://ima.sh/audit) · [ima.sh](https://ima.sh) · hello@ima.sh
+[ima.sh](https://ima.sh) · [Drupal.org](https://www.drupal.org/imash) · [LinkedIn](https://www.linkedin.com/company/imash/) · [hello@ima.sh](mailto:hello@ima.sh)
